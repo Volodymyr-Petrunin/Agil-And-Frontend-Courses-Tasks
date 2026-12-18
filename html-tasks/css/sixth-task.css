@@ -1,0 +1,45 @@
+﻿body {
+    margin: 0;
+    padding: 0;
+    background-color: #cdf6cd;
+}
+
+.number-list {
+    font-size: 1.5em;
+    font-family: Arial, sans-serif;
+    color: grey;
+    margin: 1em;
+}
+
+.unordered-list {
+    font-size: 1.5em;
+    background-color: #ff68b5;
+    font-family: "Courier New";
+    padding: 0;
+    margin: 0.5em;
+    line-height: 1.5;
+}
+
+.center-list-text {
+    text-align: center;
+}
+
+.right-list-text {
+    text-align: right;
+}
+
+.text-conteiner {
+    line-height: 0.5;
+    font-size: 1.3em;
+    margin: 0.6em;
+}
+
+.link {
+    text-decoration: none;
+    color: black;
+    text-decoration: underline black;
+}
+
+.link:hover {
+    color: #ff68b5;
+}
