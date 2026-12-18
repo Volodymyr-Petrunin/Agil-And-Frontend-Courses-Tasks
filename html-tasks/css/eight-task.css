@@ -1,0 +1,35 @@
+﻿* { padding: 0; margin: 0; box-sizing: border-box; }
+
+.group {
+    display: inline-grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    margin: 5px;
+}
+.group .outer {
+    background-color: #EFE9DC;
+    width: 220px;
+    height: 160px;
+    border: 1px solid black;
+    display: block;
+}
+.group .inner {
+    background-color: #E6BF67;
+    text-align: center;
+    height: 100%;
+}
+
+.group.with-paddings .outer {
+    padding: 10px;
+}
+
+.group.with-margins .outer {
+    margin: 10px;
+}
+
+.container {    
+    display: grid;
+    grid-template-columns: auto auto;
+    justify-content: start;
+    justify-items: start;
+}
