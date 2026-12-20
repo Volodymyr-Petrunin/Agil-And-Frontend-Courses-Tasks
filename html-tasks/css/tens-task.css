@@ -1,0 +1,36 @@
+﻿* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Times New Roman", serif;
+    text-align: center;
+}
+
+header,
+main,
+footer {
+    padding: 0.5em;
+    overflow: hidden;
+}
+
+header {
+    height: 20vh;
+    background-color: #4caf60;
+}
+
+main {
+    height: 50vh;
+    background-color: #d4ebb4;
+}
+
+footer {
+    height: 30vh;
+    background-color: #173d0e;
+    color: #d4ebb4;
+}
+
+p {
+    margin: 0 0 0.5em;
+}
