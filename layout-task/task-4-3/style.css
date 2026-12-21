@@ -1,0 +1,56 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: "Times New Roman", serif;
+}
+
+header,
+footer {
+  padding: 0.5em 1em;
+  border: 2px solid black;
+}
+
+header {
+  background-color: #e88fc8;
+}
+
+footer {
+  background-color: #857f80;
+}
+
+.middle {
+  flex-grow: 1;
+  display: flex;
+}
+
+nav,
+main,
+aside {
+  padding: 0.5em 1em;
+  border: 2px solid black;
+}
+
+p {
+  margin: 0;
+}
+
+nav {
+  flex: 1;
+  background-color: #b3eeaa;
+}
+
+main {
+  flex: 0 0 20em;
+  background-color: #d6b8e8;
+}
+
+aside {
+  flex: 1;
+  background-color: #a8e9f2;
+}
